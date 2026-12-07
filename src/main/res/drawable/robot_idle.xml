@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animation-list xmlns:android="http://schemas.android.com/apk/res/android" android:oneshot="false">
+    <item android:duration="1450">
+        <bitmap android:src="@drawable/robot_idle_frame_0" android:filter="false" />
+    </item>
+    <item android:duration="140">
+        <bitmap android:src="@drawable/robot_idle_frame_1" android:filter="false" />
+    </item>
+</animation-list>
